@@ -1,0 +1,5 @@
+# Astrology Data Manager - Requirements
+# This application relies on Python's built-in Standard Library (tkinter, json, os, sys).
+# No external pip packages are strictly required.
+
+python>=3.8
